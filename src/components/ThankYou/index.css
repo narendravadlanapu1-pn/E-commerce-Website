@@ -1,0 +1,58 @@
+.thankyou-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d1e9ff, #ffffff);
+}
+
+.thankyou-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 40px;
+  width: 400px;
+}
+
+.thankyou-card h1 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.thankyou-card p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.thankyou-img {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 25px;
+  animation: pop 0.8s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.home-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.home-btn:hover {
+  background-color: #0056b3;
+}

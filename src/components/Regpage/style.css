@@ -1,0 +1,144 @@
+/* Container: center everything */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+/* Wrapper for form + image */
+.reg-wrapper {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  max-width: 900px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+/* Left side: Image */
+.form-image {
+  flex: 1;
+  background: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.form-image img {
+  max-width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+/* Right side: Form */
+.form-card {
+  flex: 1;
+  padding: 40px 30px;
+  text-align: center;
+  min-width: 300px;
+}
+
+/* Form title */
+.title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #3a3a3a;
+}
+
+/* Input group */
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.input-group img {
+  padding: 10px;
+  background: #f0f0f0;
+  border-right: 1px solid #ddd;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  padding: 12px 10px;
+  width: 100%;
+  font-size: 15px;
+  background: transparent;
+}
+
+.input-group input:focus {
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(37,117,252,0.4);
+}
+
+/* Message */
+.message {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ff6b6b;
+}
+
+/* Switch link */
+.switch {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.switch a {
+  color: #2575fc;
+  text-decoration: none;
+}
+
+.switch a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .reg-wrapper {
+    flex-direction: column;
+  }
+
+  .form-image,
+  .form-card {
+    width: 100%;
+    max-width: none;
+  }
+
+  .form-image {
+    padding: 30px 20px;
+  }
+}

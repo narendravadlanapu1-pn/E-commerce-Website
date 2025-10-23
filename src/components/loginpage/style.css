@@ -1,0 +1,170 @@
+/* Global container */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ffe8d6, #ffd6a5);
+  padding: 20px;
+  animation: bgFade 1s ease-in-out;
+}
+
+/* Form card */
+.form-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 50px 40px;
+  width: 150px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  animation: floatUp 0.8s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 350px;
+  
+}
+
+.form-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #3a3a3a;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Avatar */
+.avatar {
+  margin-bottom: 25px;
+}
+
+.avatar img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.avatar img:hover {
+  transform: scale(1.1);
+}
+
+/* Input group */
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.input-group img {
+  padding: 0 10px;
+  width: 24px;
+  height: 24px;
+}
+
+.input-group input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px 10px;
+  font-size: 15px;
+  background: transparent;
+}
+
+.input-group:focus-within {
+  box-shadow: 0 0 8px rgba(255, 140, 0, 0.3);
+  transform: scale(1.02);
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(255, 126, 95, 0.4);
+}
+
+/* Message & switch text */
+.message {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ff4d4f;
+  min-height: 20px;
+}
+
+.switch {
+  color: #3a3a3a;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.switch a {
+  color: #ff7e5f;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.switch a:hover {
+  color: #feb47b;
+}
+
+/* Animations */
+@keyframes floatUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes bgFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .form-card {
+    width: 90%;
+    padding: 40px 30px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}
+
+.login-logo{
+  height: 100px;
+  width: 100px;
+}
